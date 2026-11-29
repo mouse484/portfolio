@@ -35,7 +35,7 @@
     "svelte-check": "4.7.8",
     "svelte-eslint-parser": "1.12.0",
     "typescript": "6.0.3",
-    "vite": "8.3.8",
+    "vite": "8.4.0",
     "wrangler": "4.168.0"
   }
 }
