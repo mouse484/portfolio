@@ -203,13 +203,13 @@ importers:
         version: 1.1.16(postcss-html@2.0.0(postcss@8.5.34))(stylelint-order@8.1.2(stylelint@18.2.0))(stylelint@18.2.0)
       '@sveltejs/adapter-cloudflare':
         specifier: 8.0.4
-        version: 8.0.4(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0(@typescript-eslint/types@8.72.0))(vite@8.4.4(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.72.0))(typescript@6.0.3)(vite@8.4.4(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(vite@8.4.4(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(workerd@1.20261216.1)(wrangler@4.176.0)
+        version: 8.0.4(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0(@typescript-eslint/types@8.72.0))(vite@8.4.5(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.72.0))(typescript@6.0.3)(vite@8.4.5(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(vite@8.4.5(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(workerd@1.20261216.1)(wrangler@4.176.0)
       '@sveltejs/kit':
         specifier: 3.5.3
-        version: 3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0(@typescript-eslint/types@8.72.0))(vite@8.4.4(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.72.0))(typescript@6.0.3)(vite@8.4.4(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
+        version: 3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0(@typescript-eslint/types@8.72.0))(vite@8.4.5(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.72.0))(typescript@6.0.3)(vite@8.4.5(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
       '@sveltejs/vite-plugin-svelte':
         specifier: 7.3.3
-        version: 7.3.3(svelte@5.63.0(@typescript-eslint/types@8.72.0))(vite@8.4.4(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
+        version: 7.3.3(svelte@5.63.0(@typescript-eslint/types@8.72.0))(vite@8.4.5(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
       eslint:
         specifier: 10.17.0
         version: 10.17.0(jiti@2.7.0)(supports-color@10.2.2)
@@ -235,8 +235,8 @@ importers:
         specifier: 6.0.3
         version: 6.0.3
       vite:
-        specifier: 8.4.4
-        version: 8.4.4(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+        specifier: 8.4.5
+        version: 8.4.5(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
       wrangler:
         specifier: 4.176.0
         version: 4.176.0
@@ -3078,8 +3078,8 @@ packages:
     resolution: {integrity: sha512-mMVzj0TXExtVdlDEq+Mzp0eyOuyznNpFobNM3uAqe3HVm/Ps2c+u17BligMkZjZCA6EiXpoon8iRTer3iu40SQ==}
     engines: {node: '>=18.12.0'}
 
-  vite@8.4.4:
-    resolution: {integrity: sha512-UTXAyqEBRcwJNo562rfFirbxBDHRJg7RbYGBdSDsBp+UyZQqc3aOX39Mi0ga4gPT8T0/9w8lMTaDC/RTaJO+RQ==}
+  vite@8.4.5:
+    resolution: {integrity: sha512-D1pBGmAqvuYEVw9z3VK+O6fJfBwr5/C8DFo7oTls79y0gf3lLyXI1zGn8T1mQMenZtdcSPtsB6ag0VsX3sLAhA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -3351,12 +3351,12 @@ snapshots:
     optionalDependencies:
       workerd: 1.20261216.1
 
-  '@cloudflare/vite-plugin@1.70.1(vite@8.4.4(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(workerd@1.20261216.1)(wrangler@4.176.0)':
+  '@cloudflare/vite-plugin@1.70.1(vite@8.4.5(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(workerd@1.20261216.1)(wrangler@4.176.0)':
     dependencies:
       '@cloudflare/unenv-preset': 2.16.2(unenv@2.0.0-rc.24)(workerd@1.20261216.1)
       miniflare: 5.20261117.0-beta
       unenv: 2.0.0-rc.24
-      vite: 8.4.4(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.4.5(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
       wrangler: 4.176.0
       ws: 8.22.0
     transitivePeerDependencies:
@@ -4028,11 +4028,11 @@ snapshots:
     dependencies:
       acorn: 8.19.0
 
-  '@sveltejs/adapter-cloudflare@8.0.4(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0(@typescript-eslint/types@8.72.0))(vite@8.4.4(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.72.0))(typescript@6.0.3)(vite@8.4.4(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(vite@8.4.4(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(workerd@1.20261216.1)(wrangler@4.176.0)':
+  '@sveltejs/adapter-cloudflare@8.0.4(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0(@typescript-eslint/types@8.72.0))(vite@8.4.5(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.72.0))(typescript@6.0.3)(vite@8.4.5(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(vite@8.4.5(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(workerd@1.20261216.1)(wrangler@4.176.0)':
     dependencies:
-      '@cloudflare/vite-plugin': 1.70.1(vite@8.4.4(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(workerd@1.20261216.1)(wrangler@4.176.0)
+      '@cloudflare/vite-plugin': 1.70.1(vite@8.4.5(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))(workerd@1.20261216.1)(wrangler@4.176.0)
       '@rolldown/pluginutils': 1.0.1
-      '@sveltejs/kit': 3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0(@typescript-eslint/types@8.72.0))(vite@8.4.4(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.72.0))(typescript@6.0.3)(vite@8.4.4(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
+      '@sveltejs/kit': 3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0(@typescript-eslint/types@8.72.0))(vite@8.4.5(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.72.0))(typescript@6.0.3)(vite@8.4.5(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
       magic-string: 1.4.3
       wrangler: 4.176.0
     transitivePeerDependencies:
@@ -4043,12 +4043,12 @@ snapshots:
       - vite
       - workerd
 
-  '@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0(@typescript-eslint/types@8.72.0))(vite@8.4.4(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.72.0))(typescript@6.0.3)(vite@8.4.4(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))':
+  '@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0(@typescript-eslint/types@8.72.0))(vite@8.4.5(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.63.0(@typescript-eslint/types@8.72.0))(typescript@6.0.3)(vite@8.4.5(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@rolldown/pluginutils': 1.0.1
       '@standard-schema/spec': 1.1.0
-      '@sveltejs/vite-plugin-svelte': 7.3.3(svelte@5.63.0(@typescript-eslint/types@8.72.0))(vite@8.4.4(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
+      '@sveltejs/vite-plugin-svelte': 7.3.3(svelte@5.63.0(@typescript-eslint/types@8.72.0))(vite@8.4.5(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
       cookie: 2.0.1
       devalue: 6.0.4
       esm-env: 1.2.2
@@ -4056,18 +4056,18 @@ snapshots:
       mrmime: 2.0.1
       sirv: 3.0.2
       svelte: 5.63.0(@typescript-eslint/types@8.72.0)
-      vite: 8.4.4(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.4.5(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
     optionalDependencies:
       typescript: 6.0.3
 
   '@sveltejs/load-config@0.2.4': {}
 
-  '@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0(@typescript-eslint/types@8.72.0))(vite@8.4.4(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))':
+  '@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.63.0(@typescript-eslint/types@8.72.0))(vite@8.4.5(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       obug: 3.0.0
       svelte: 5.63.0(@typescript-eslint/types@8.72.0)
-      vite: 8.4.4(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
-      vitefu: 1.1.3(vite@8.4.4(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
+      vite: 8.4.5(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+      vitefu: 1.1.3(vite@8.4.5(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
 
   '@types/debug@4.1.13':
     dependencies:
@@ -6113,7 +6113,7 @@ snapshots:
 
   verkit@0.4.1: {}
 
-  vite@8.4.4(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1):
+  vite@8.4.5(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -6127,9 +6127,9 @@ snapshots:
       napi-windows-process-start-time: 0.1.0
       yaml: 2.9.1
 
-  vitefu@1.1.3(vite@8.4.4(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)):
+  vitefu@1.1.3(vite@8.4.5(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)):
     optionalDependencies:
-      vite: 8.4.4(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.4.5(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
 
   vue-eslint-parser@10.4.1(eslint@10.17.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2):
     dependencies:
